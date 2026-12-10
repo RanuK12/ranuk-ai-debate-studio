@@ -350,33 +350,6 @@
       "text": "So here is the real question on Will Smart Glasses Replace Smartphones: do you trust human accountability or algorithmic scale?"
     }
   ],
-  "ai_hiring_bias": [
-    {
-      "speaker": "A",
-      "tag": "OPENING HOOK",
-      "text": "Look at the real numbers, Tiffany: AI hiring removes human bias and finds hidden talent."
-    },
-    {
-      "speaker": "B",
-      "tag": "LIVE INTERRUPT",
-      "text": "Wait a second, Kyle! That ignores what is actually happening right now: AI hiring scales bias at massive speed and should be heavily restricted."
-    },
-    {
-      "speaker": "A",
-      "tag": "REALITY CHECK",
-      "text": "When you test 'Should AI Decide Who Gets Hired' under real-world liability and edge cases, one bad hallucination destroys years of trust."
-    },
-    {
-      "speaker": "B",
-      "tag": "COUNTER-EVIDENCE",
-      "text": "Except humans make those exact mistakes every single day, Kyle, while verifiable AI systems improve across millions of cases overnight."
-    },
-    {
-      "speaker": "A",
-      "tag": "FINAL VERDICT",
-      "text": "So here is the real question on Should AI Decide Who Gets Hired: do you trust human accountability or algorithmic scale?"
-    }
-  ],
   "rust_vs_cpp": [
     {
       "speaker": "A",
@@ -753,6 +726,87 @@
       "speaker": "A",
       "tag": "FINAL VERDICT",
       "text": "Will Bitcoin upgrade 100% before quantum computers arrive, or will it be too late?"
+    }
+  ],
+  "starlink_vs_fiber": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "Starlink's 100mbps beats fiber in rural areas, 40% of US"
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Cody, fiber's 10gbps speed surpasses Starlink's latency issues"
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Morgan, fiber's $1000/mile installation cost is unfeasible"
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "But Cody, Google Fiber's $50/month pricing proves affordability"
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Will you pay more for fiber's speed or choose Starlink's global reach?"
+    }
+  ],
+  "ai_ban_in_schools": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "ChatGPT destroys learning, 70% of students use it to cheat."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Frank, Stanford uses AI to teach critical thinking, it's about guidance."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But Zoe, AI-generated essays are undetectable, ruining academic integrity."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Actually, MIT's AI literacy program shows 90% of students use AI responsibly."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So, do we risk generations to AI or protect them with a ban?"
+    }
+  ],
+  "ai_hiring_bias": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "AI hiring removes bias, finding 25% more hidden talent."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Kyle, AI scales bias, rejecting 70% of qualified blacks."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Tiffany, your restrictions would halt 40% of diverse hires."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Kyle, Amazon's AI tool failed, biased against women."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Do we risk human bias or AI's potential blindspots?"
     }
   ]
 }
