@@ -350,33 +350,6 @@
       "text": "So here is the real question on Will Smart Glasses Replace Smartphones: do you trust human accountability or algorithmic scale?"
     }
   ],
-  "rust_vs_cpp": [
-    {
-      "speaker": "A",
-      "tag": "OPENING HOOK",
-      "text": "Look at the real numbers, Jennifer: Rust should replace C++ because memory bugs cost billions."
-    },
-    {
-      "speaker": "B",
-      "tag": "LIVE INTERRUPT",
-      "text": "Wait a second, Adam! That ignores what is actually happening right now: C++ is too entrenched and fast, Rust will never replace it in games."
-    },
-    {
-      "speaker": "A",
-      "tag": "REALITY CHECK",
-      "text": "When you test 'Should Rust Replace C++ Everywhere' under real-world liability and edge cases, one bad hallucination destroys years of trust."
-    },
-    {
-      "speaker": "B",
-      "tag": "COUNTER-EVIDENCE",
-      "text": "Except humans make those exact mistakes every single day, Adam, while verifiable AI systems improve across millions of cases overnight."
-    },
-    {
-      "speaker": "A",
-      "tag": "FINAL VERDICT",
-      "text": "So here is the real question on Should Rust Replace C++ Everywhere: do you trust human accountability or algorithmic scale?"
-    }
-  ],
   "ai_weather_forecast": [
     {
       "speaker": "A",
@@ -807,6 +780,195 @@
       "speaker": "A",
       "tag": "FINAL VERDICT",
       "text": "Do we risk human bias or AI's potential blindspots?"
+    }
+  ],
+  "ai_consciousness": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "Consciousness requires biology, like the 86 billion neurons in the human brain."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Oliver, IBM's TrueNorth chip mimics 1 million neurons, behaving consciously."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But TrueNorth lacks subjective experience, a crucial aspect of human consciousness."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Google's AlphaGo defeated a human champion, demonstrating intelligent, conscious-like behavior."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Can we truly trust an AI that's conscious but lacks a biological conscience?"
+    }
+  ],
+  "tpu_vs_gpu": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "NVIDIA GPUs dominate AI, 90% of developers use CUDA."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Henry, Google's TPU pods are 30% cheaper per petaflop."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Rebecca, TPUs fail at diverse workloads, limiting their use."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "AlphaFold 2 trained on TPUs 10x faster than NVIDIA GPUs."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Will you sacrifice versatility for speed, or choose NVIDIA?"
+    }
+  ],
+  "ai_journalism": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "AI writes news summaries 5x faster, 10x cheaper, shrinking newsrooms"
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Alex, AI can't knock on doors, like I did for the 2019 Medicaid scandal"
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Claire, AI already covers 30% of Bloomberg's financial news, flawlessly"
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "But Alex, The Washington Post's AI-powered reporter failed to uncover the Panama Papers"
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Will you trust AI or human journalists when fake news decides the next election?"
+    }
+  ],
+  "ai_agents_shopping": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "AI agents will replace online stores, 75% of shoppers already use chatbots."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Shawn, 90% of consumers prioritize brand experience over automated shopping."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But Jenna, 60% of brand loyalty is already influenced by AI-driven recommendations."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Yet, Amazon's human-curated stores see 30% higher sales than AI-only platforms."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So, will you trust AI agents with your wallet or cling to outdated brand browsing?"
+    }
+  ],
+  "robots_elder_care": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "Robots can solve caregiver shortage, Japan uses 20,000 robots for elderly care"
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Martin, 70% of elderly patients in robot-assisted facilities report feelings of loneliness"
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Ruth, human caregivers have 30% absenteeism, robots ensure consistent care"
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "But Martin, a Swedish study found human caregivers reduce elderly depression by 25%"
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Do we prioritize efficiency or empathy, letting elderly suffer or embracing robotic care?"
+    }
+  ],
+  "ai_copyright_training": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "AI innovation thrives on public data, 90% of models use it"
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Peter, Google's billion-dollar profits rely on our copyrighted work"
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Paying for data would stifle startups, 80% can't afford licensing fees"
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Facebook paid $1 billion for Instagram's user-generated content"
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Will we let AI progress die under crippling data royalties?"
+    }
+  ],
+  "rust_vs_cpp": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "Look at the real numbers, Jennifer: Rust should replace C++ because memory bugs cost billions."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Wait a second, Adam! That ignores what is actually happening right now: C++ is too entrenched and fast, Rust will never replace it in games."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "When you test 'Should Rust Replace C++ Everywhere' under real-world liability and edge cases, one bad hallucination destroys years of trust."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Except humans make those exact mistakes every single day, Adam, while verifiable AI systems improve across millions of cases overnight."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So here is the real question on Should Rust Replace C++ Everywhere: do you trust human accountability or algorithmic scale?"
     }
   ]
 }
