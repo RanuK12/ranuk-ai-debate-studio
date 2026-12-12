@@ -350,33 +350,6 @@
       "text": "So here is the real question on Will Smart Glasses Replace Smartphones: do you trust human accountability or algorithmic scale?"
     }
   ],
-  "ai_weather_forecast": [
-    {
-      "speaker": "A",
-      "tag": "OPENING HOOK",
-      "text": "Look at the real numbers, Kelly: Physics models remain the gold standard for weather forecasting."
-    },
-    {
-      "speaker": "B",
-      "tag": "LIVE INTERRUPT",
-      "text": "Wait a second, Paul! That ignores what is actually happening right now: AI forecasts are already faster and more accurate than physics supercomputers."
-    },
-    {
-      "speaker": "A",
-      "tag": "REALITY CHECK",
-      "text": "When you test 'Can AI Predict the Weather Better Than Supercomputers' under real-world liability and edge cases, one bad hallucination destroys years of trust."
-    },
-    {
-      "speaker": "B",
-      "tag": "COUNTER-EVIDENCE",
-      "text": "Except humans make those exact mistakes every single day, Paul, while verifiable AI systems improve across millions of cases overnight."
-    },
-    {
-      "speaker": "A",
-      "tag": "FINAL VERDICT",
-      "text": "So here is the real question on Can AI Predict the Weather Better Than Supercomputers: do you trust human accountability or algorithmic scale?"
-    }
-  ],
   "ubi_because_ai": [
     {
       "speaker": "A",
@@ -969,6 +942,33 @@
       "speaker": "A",
       "tag": "FINAL VERDICT",
       "text": "So here is the real question on Should Rust Replace C++ Everywhere: do you trust human accountability or algorithmic scale?"
+    }
+  ],
+  "ai_weather_forecast": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "Supercomputers still outperform AI, predicting 90% of hurricanes accurately."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Paul, AI forecasts now beat supercomputers, predicting 95% of European storms."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But AI fails in extreme weather, like the 2020 Australian bushfires."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Actually, Google's AI predicted the 2022 California floods 3 days before supercomputers."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So, do we risk lives on AI's untested weather forecasts or stick with proven supercomputers?"
     }
   ]
 }
