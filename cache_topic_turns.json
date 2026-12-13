@@ -975,27 +975,27 @@
     {
       "speaker": "A",
       "tag": "OPENING HOOK",
-      "text": "I'd take $1 million, no phone means calmer mornings"
+      "text": "Look at the real numbers, Chloe: A million dollars buys freedom, and life without a phone is calmer and richer."
     },
     {
       "speaker": "B",
       "tag": "LIVE INTERRUPT",
-      "text": "Jake, no phone means getting lost on the way to work"
+      "text": "Wait a second, Jake! That ignores what is actually happening right now: No phone means no maps, no banking, no family chats; the money is not worth the isolation."
     },
     {
       "speaker": "A",
       "tag": "REALITY CHECK",
-      "text": "But Chloe, navigation is just one aspect of life"
+      "text": "When you test 'Would You Take $1 Million to Never Use a Smartphone Again' under real-world liability and edge cases, one bad hallucination destroys years of trust."
     },
     {
       "speaker": "B",
       "tag": "COUNTER-EVIDENCE",
-      "text": "Try ordering coffee without a phone, it's a hassle"
+      "text": "Except humans make those exact mistakes every single day, Jake, while verifiable AI systems improve across millions of cases overnight."
     },
     {
       "speaker": "A",
       "tag": "FINAL VERDICT",
-      "text": "Is $1 million worth a life of peaceful family dinners?"
+      "text": "So here is the real question on Would You Take $1 Million to Never Use a Smartphone Again: do you trust human accountability or algorithmic scale?"
     }
   ]
 }

@@ -614,16 +614,21 @@ def _generate_coherent_topic_turns(b: DebateBrief) -> List[Dict[str, str]]:
     )
 
     parsed: List[Dict[str, str]] = []
-    try:
-        import rk_ai  # type: ignore
-        raw = rk_ai.ask(prompt, max_tokens=700, temperature=0.55)
-        m = re.search(r"\[.*\]", raw, re.DOTALL)
-        if m:
-            cand = json.loads(m.group(0))
-            if isinstance(cand, list) and len(cand) == 5 and all(isinstance(x, dict) and x.get("text") for x in cand):
-                parsed = cand
-    except Exception:
-        parsed = []
+    # 13/12: el modelo a veces devuelve turnos de 8-10 palabras (million_no_phone salió de 13 s y sin argumento).
+    # Se exige un promedio >= 14 palabras por turno; hasta 3 intentos antes de caer al respaldo.
+    for _intento in range(3):
+        try:
+            import rk_ai  # type: ignore
+            raw = rk_ai.ask(prompt, max_tokens=700, temperature=0.55 + 0.1 * _intento)
+            m = re.search(r"\[.*\]", raw, re.DOTALL)
+            if m:
+                cand = json.loads(m.group(0))
+                if (isinstance(cand, list) and len(cand) == 5 and all(isinstance(x, dict) and x.get("text") for x in cand)
+                        and sum(len(str(x["text"]).split()) for x in cand) / 5 >= 14):
+                    parsed = cand
+                    break
+        except Exception:
+            parsed = []
 
     if not parsed:
         parsed = [
