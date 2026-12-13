@@ -350,33 +350,6 @@
       "text": "So here is the real question on Will Smart Glasses Replace Smartphones: do you trust human accountability or algorithmic scale?"
     }
   ],
-  "ubi_because_ai": [
-    {
-      "speaker": "A",
-      "tag": "OPENING HOOK",
-      "text": "Look at the real numbers, Diana: AI automation will make universal basic income unavoidable."
-    },
-    {
-      "speaker": "B",
-      "tag": "LIVE INTERRUPT",
-      "text": "Wait a second, Scott! That ignores what is actually happening right now: AI will create new jobs like every technology before, UBI is unnecessary."
-    },
-    {
-      "speaker": "A",
-      "tag": "REALITY CHECK",
-      "text": "When you test 'Will AI Force Universal Basic Income' under real-world liability and edge cases, one bad hallucination destroys years of trust."
-    },
-    {
-      "speaker": "B",
-      "tag": "COUNTER-EVIDENCE",
-      "text": "Except humans make those exact mistakes every single day, Scott, while verifiable AI systems improve across millions of cases overnight."
-    },
-    {
-      "speaker": "A",
-      "tag": "FINAL VERDICT",
-      "text": "So here is the real question on Will AI Force Universal Basic Income: do you trust human accountability or algorithmic scale?"
-    }
-  ],
   "tiktok_algorithm_harm": [
     {
       "speaker": "A",
@@ -969,6 +942,33 @@
       "speaker": "A",
       "tag": "FINAL VERDICT",
       "text": "So, do we risk lives on AI's untested weather forecasts or stick with proven supercomputers?"
+    }
+  ],
+  "ubi_because_ai": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "AI automation will force UBI, 30% of jobs are at risk by 2030"
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Scott, AI created 3.5 million new jobs in the US last year alone"
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But Diana, most new jobs are low-wage, exacerbating income inequality"
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Yet, Singapore's AI-driven economy boosted median income by 15% since 2018"
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Will we wait for 50% of jobs to disappear before adopting UBI?"
     }
   ]
 }
