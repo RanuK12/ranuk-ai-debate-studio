@@ -970,5 +970,32 @@
       "tag": "FINAL VERDICT",
       "text": "Will we wait for 50% of jobs to disappear before adopting UBI?"
     }
+  ],
+  "million_no_phone": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "I'd take $1 million, no phone means calmer mornings"
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Jake, no phone means getting lost on the way to work"
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But Chloe, navigation is just one aspect of life"
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Try ordering coffee without a phone, it's a hassle"
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Is $1 million worth a life of peaceful family dinners?"
+    }
   ]
 }

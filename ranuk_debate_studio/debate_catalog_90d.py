@@ -29,6 +29,83 @@ UI_MODELS = [
 # (slug, question, (A name, gender, role, stance), (B name, gender, role, stance), hashtags)
 _T = Tuple[str, str, Tuple[str, str, str, str], Tuple[str, str, str, str], List[str]]
 
+# 13/12/2026: temario humano. Auditoría: 23 Shorts en YouTube con mediana 84 vistas y "eligió mirar" 15-34 %;
+# los temas eran de nicho tech ("Rust vs C++", "TPU vs GPU", "Transformers replaced?"), que el feed general no
+# entiende en un segundo. Estos dilemas los entiende cualquiera y obligan a tomar partido; van PRIMERO (el
+# selector toma el primer tema sin publicar). HOOKS = el texto gigante del cuadro 0 (2-5 palabras).
+HUMAN_TOPICS: List[_T] = [
+    ("million_no_phone", "Would You Take $1 Million to Never Use a Smartphone Again?",
+     ("Jake Turner", "M", "Minimalist Podcaster", "A million dollars buys freedom, and life without a phone is calmer and richer."),
+     ("Chloe Adams", "F", "Busy Nurse and Mom", "No phone means no maps, no banking, no family chats; the money is not worth the isolation."),
+     ["WouldYouRather", "Money", "Smartphone"]),
+    ("rich_no_friends", "Rich With Zero Friends or Broke With Loyal Ones?",
+     ("Victor Hale", "M", "Self-Made Investor", "Money solves almost every problem, and you can always build new friendships later."),
+     ("Maya Lopez", "F", "Community Organizer", "Loyal friends are what get you through the worst days; money cannot buy that."),
+     ["WouldYouRather", "Money", "Friendship"]),
+    ("cats_vs_dogs_love", "Cats vs Dogs: Who Actually Loves You More?",
+     ("Ben Carter", "M", "Dog Trainer", "Dogs show loyalty every single day; they wait at the door and would protect you."),
+     ("Sophie Moore", "F", "Cat Behaviorist", "Cats choose you freely, and that quiet choice is a deeper kind of love."),
+     ["CatsVsDogs", "Pets", "Animals"]),
+    ("iphone_vs_android_scam", "iPhone vs Android: Which One Is Actually a Scam?",
+     ("Leo Grant", "M", "Android Power User", "iPhones charge premium prices for features Android had years earlier."),
+     ("Ava Chen", "F", "Apple Fan and Designer", "Android phones lose updates fast; an iPhone lasts years and keeps its value."),
+     ["iPhone", "Android", "Smartphone"]),
+    ("check_partner_phone", "Is Checking Your Partner's Phone Ever OK?",
+     ("Nick Walsh", "M", "Relationship Coach", "If you feel the need to check, the trust is already broken, so checking is fair."),
+     ("Grace Kim", "F", "Couples Therapist", "Checking a partner's phone is a violation; privacy is the base of any relationship."),
+     ["Relationships", "Dating", "Trust"]),
+    ("tipping_too_far", "Has Tipping Culture Gone Too Far?",
+     ("Sam Rivera", "M", "Restaurant Customer", "Tablets asking for 25 percent at a coffee counter are pure guilt-tripping."),
+     ("Lily Park", "F", "Server and Student", "Tips are how service workers pay rent, because wages are still too low."),
+     ["Tipping", "Money", "Restaurants"]),
+    ("first_date_who_pays", "First Date: Should You Split the Bill?",
+     ("Ryan Brooks", "M", "Traditional Dater", "Whoever asked should pay; it is about effort and making the date special."),
+     ("Zoe Martin", "F", "Modern Dating Writer", "Splitting the bill is fair, equal, and avoids awkward expectations."),
+     ["Dating", "Relationships", "Money"]),
+    ("kids_phone_before_13", "Should Kids Get a Phone Before 13?",
+     ("Mark Ellis", "M", "Father of Three", "A phone keeps kids safe and connected; every classmate already has one."),
+     ("Nora Diaz", "F", "Child Psychologist", "Phones before 13 wreck attention, sleep and confidence; kids should wait."),
+     ["Parenting", "Kids", "Smartphone"]),
+    ("college_worth_debt", "Is College Still Worth the Debt?",
+     ("Alex Price", "M", "Self-Taught Programmer", "Students borrow tens of thousands for degrees employers no longer require."),
+     ("Emma Hayes", "F", "University Career Advisor", "Graduates still earn far more over a lifetime, so college pays off."),
+     ["College", "StudentDebt", "Career"]),
+    ("home_vs_office", "Work From Home or Office: Who's Actually More Productive?",
+     ("Chris Lane", "M", "Remote Software Lead", "No commute and fewer interruptions make remote workers get more done."),
+     ("Olivia Reed", "F", "Startup Operations Head", "Real teamwork and learning happen in the office, not on video calls."),
+     ["WorkFromHome", "Career", "Productivity"]),
+    ("pineapple_pizza", "Pineapple on Pizza: Genius or Crime?",
+     ("Tony Russo", "M", "Italian Pizza Chef", "Fruit on pizza ruins a perfect balance that took centuries to build."),
+     ("Mia Johnson", "F", "Food Blogger", "Sweet and salty is a classic combo; pineapple pizza is simply delicious."),
+     ["Pizza", "Food", "Debate"]),
+    ("early_bird_night_owl", "Early Birds vs Night Owls: Who Wins at Life?",
+     ("Paul Bennett", "M", "5AM Club Coach", "Waking at five gives you quiet hours that successful people swear by."),
+     ("Ella Scott", "F", "Night Shift Musician", "Night owls are just wired differently, and forcing 5AM wrecks them."),
+     ["Productivity", "Sleep", "Lifestyle"]),
+    ("quit_social_10k", "Would You Quit Social Media for a Year for $10,000?",
+     ("Dylan Ross", "M", "Digital Detox Fan", "Ten thousand dollars plus a calmer mind is the easiest deal ever."),
+     ("Amber Fox", "F", "Small Business Owner", "Social media is how many people earn, connect and find work; a year off costs more."),
+     ["SocialMedia", "WouldYouRather", "Money"]),
+    ("past_or_future", "Would You Travel to the Past or the Future?",
+     ("Henry Wood", "M", "History Teacher", "Seeing the pyramids being built or meeting your grandparents young beats anything."),
+     ("Ruby Lee", "F", "Science Fiction Author", "The future is where all the answers are; the past is already written."),
+     ["TimeTravel", "WouldYouRather", "Science"]),
+    ("are_we_alone", "Are We Alone in the Universe?",
+     ("Oscar Hunt", "M", "Astronomy Professor", "With billions of planets in our galaxy alone, life elsewhere is almost certain."),
+     ("Isla Ward", "F", "Skeptical Biologist", "After decades of searching we have zero signals; Earth might be truly unique."),
+     ["Space", "Aliens", "Science"]),
+]
+HOOKS: Dict[str, str] = {
+    "million_no_phone": "$1M = NO PHONE FOREVER", "rich_no_friends": "RICH OR LOYAL FRIENDS?",
+    "cats_vs_dogs_love": "CATS VS DOGS", "iphone_vs_android_scam": "IPHONE OR ANDROID?",
+    "check_partner_phone": "CHECK THEIR PHONE?", "tipping_too_far": "25% TIP... FOR COFFEE?",
+    "first_date_who_pays": "FIRST DATE: WHO PAYS?", "kids_phone_before_13": "PHONE AT AGE 10?",
+    "college_worth_debt": "IS COLLEGE A SCAM?", "home_vs_office": "HOME OR OFFICE?",
+    "pineapple_pizza": "PINEAPPLE PIZZA?", "early_bird_night_owl": "5AM OR 2AM?",
+    "quit_social_10k": "$10K = NO SOCIAL MEDIA", "past_or_future": "PAST OR FUTURE?",
+    "are_we_alone": "ARE WE ALONE?",
+}
+
 TOPICS: List[_T] = [
     ("ai_agents_replace_junior_devs", "Will AI Coding Agents Replace Junior Developers by 2027?",
      ("Marcus Reed", "M", "Big Tech Engineering Manager", "Junior developers are still essential because someone has to own, debug and understand production code."),
@@ -459,7 +536,7 @@ def _build_meta(b: DebateBrief) -> None:
         f"🚀 Built by Ranuk IT Solutions — https://ranuk.dev\n\n"
         f"{hashtag_line}"
     )
-    tt_tags = " ".join(f"#{h}" for h in (topic_tags[:3] + ["AI", "NVIDIA", "tech", "fyp", "foryou"]))
+    tt_tags = " ".join(f"#{h}" for h in (topic_tags[:3] + ["AI", "debate"]))
     b.tiktok_caption = (
         f"{q} 🤖⚔️ Two NVIDIA AI voice models debate live, unscripted. Who won? A or B? 👇 {tt_tags}"
     )
@@ -489,6 +566,7 @@ def build_calendar(start: date = START_DATE) -> List[DebateBrief]:
     return out
 
 
+TOPICS = HUMAN_TOPICS + [t for t in TOPICS if t[0] not in {h[0] for h in HUMAN_TOPICS}]
 CALENDAR: List[DebateBrief] = build_calendar()
 CALENDAR_BY_SLUG: Dict[str, DebateBrief] = {b.slug: b for b in CALENDAR}
 
@@ -524,7 +602,7 @@ def _generate_coherent_topic_turns(b: DebateBrief) -> List[Dict[str, str]]:
         f"SPEAKER A: {b.speaker_a.name} ({b.speaker_a.role}) — Stance: {b.speaker_a.stance}\n"
         f"SPEAKER B: {b.speaker_b.name} ({b.speaker_b.role}) — Stance: {b.speaker_b.stance}\n\n"
         f"STRICT RULES:\n"
-        f"1. Every single turn MUST be 100% specific to '{b.question}' with concrete real-world facts, numbers, or examples. NEVER use generic software engineering clichés if the topic is medicine, music, law, finance, space, etc.\n"
+        f"1. Every single turn MUST be 100% specific to '{b.question}' with concrete, relatable everyday examples (a coffee counter, a family dinner, a first date). Use a number only if it is widely known and true; never invent statistics. NEVER use tech jargon or software engineering clichés unless the topic is about tech.\n"
         f"2. Each turn must be 18 to 26 words (punchy spoken English, natural interruption flow).\n"
         f"3. Turn 1 (Speaker A, tag 'OPENING HOOK'): Bold claim + specific fact supporting A's stance.\n"
         f"4. Turn 2 (Speaker B, tag 'LIVE INTERRUPT'): Interrupts {first_a} by name with a sharp counter-fact supporting B's stance.\n"
@@ -607,6 +685,11 @@ def get_scenario_and_turns(slug: str) -> Tuple[Any, List[Any], str]:
         captions=[],
     )
 
+    if b.slug in HOOKS:
+        try:
+            scenario.hook = HOOKS[b.slug]
+        except Exception:
+            pass
     turn_specs = _generate_coherent_topic_turns(b)
     overlaps = [0, 440, 340, 420, 240]
     rates = ["+8%", "+9%", "+9%", "+9%", "+8%"]
