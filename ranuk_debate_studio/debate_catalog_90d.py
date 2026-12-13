@@ -603,7 +603,7 @@ def _generate_coherent_topic_turns(b: DebateBrief) -> List[Dict[str, str]]:
         f"SPEAKER B: {b.speaker_b.name} ({b.speaker_b.role}) — Stance: {b.speaker_b.stance}\n\n"
         f"STRICT RULES:\n"
         f"1. Every single turn MUST be 100% specific to '{b.question}' with concrete, relatable everyday examples (a coffee counter, a family dinner, a first date). Use a number only if it is widely known and true; never invent statistics. NEVER use tech jargon or software engineering clichés unless the topic is about tech.\n"
-        f"2. Each turn must be 18 to 26 words (punchy spoken English, natural interruption flow).\n"
+        f"2. Each turn is TWO short sentences, 18 to 26 words total (punchy spoken English, natural interruption flow).\n"
         f"3. Turn 1 (Speaker A, tag 'OPENING HOOK'): Bold claim + specific fact supporting A's stance.\n"
         f"4. Turn 2 (Speaker B, tag 'LIVE INTERRUPT'): Interrupts {first_a} by name with a sharp counter-fact supporting B's stance.\n"
         f"5. Turn 3 (Speaker A, tag 'REALITY CHECK'): Exposes the critical flaw, risk, or failure case in {first_b}'s argument.\n"
@@ -616,19 +616,36 @@ def _generate_coherent_topic_turns(b: DebateBrief) -> List[Dict[str, str]]:
     parsed: List[Dict[str, str]] = []
     # 13/12: el modelo a veces devuelve turnos de 8-10 palabras (million_no_phone salió de 13 s y sin argumento).
     # Se exige un promedio >= 14 palabras por turno; hasta 3 intentos antes de caer al respaldo.
-    for _intento in range(3):
+    # El ruteo por defecto de rk_ai cae en un modelo que escribe frases telegráficas (9 palabras de promedio);
+    # se recorre el ranking vivo de proveedores (rk_llm_salud) en modo estricto, como el guion de Bilibili.
+    import time as _time
+    try:
+        import rk_ai  # type: ignore
+        import rk_llm_salud  # type: ignore
+        provs = rk_llm_salud.orden("debate_guion", ["nvidia", "openrouter", "zai", "gemini", "groq", "mistral", "cloudflare"])
+    except Exception:
+        provs = []
+    for _prov in provs[:5]:
+        _t0, _res = _time.time(), "error"
         try:
-            import rk_ai  # type: ignore
-            raw = rk_ai.ask(prompt, max_tokens=700, temperature=0.55 + 0.1 * _intento)
-            m = re.search(r"\[.*\]", raw, re.DOTALL)
+            raw = rk_ai.ask(prompt, max_tokens=900, temperature=0.6, provider=_prov, strict=True)
+            m = re.search(r"\[.*\]", raw or "", re.DOTALL)
+            _res = "json"
             if m:
                 cand = json.loads(m.group(0))
-                if (isinstance(cand, list) and len(cand) == 5 and all(isinstance(x, dict) and x.get("text") for x in cand)
-                        and sum(len(str(x["text"]).split()) for x in cand) / 5 >= 14):
-                    parsed = cand
-                    break
+                if isinstance(cand, list) and len(cand) == 5 and all(isinstance(x, dict) and x.get("text") for x in cand):
+                    _res = "corto"
+                    if sum(len(str(x["text"]).split()) for x in cand) / 5 >= 14:
+                        parsed, _res = cand, "ok"
         except Exception:
             parsed = []
+        finally:
+            try:
+                rk_llm_salud.anotar("debate_guion", _prov, _res, _time.time() - _t0)
+            except Exception:
+                pass
+        if parsed:
+            break
 
     if not parsed:
         parsed = [

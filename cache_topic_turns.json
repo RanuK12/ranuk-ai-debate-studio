@@ -975,27 +975,27 @@
     {
       "speaker": "A",
       "tag": "OPENING HOOK",
-      "text": "Look at the real numbers, Chloe: A million dollars buys freedom, and life without a phone is calmer and richer."
+      "text": "I’d take $1M to ditch my phone—average person checks it 100+ times daily, draining focus and joy."
     },
     {
       "speaker": "B",
       "tag": "LIVE INTERRUPT",
-      "text": "Wait a second, Jake! That ignores what is actually happening right now: No phone means no maps, no banking, no family chats; the money is not worth the isolation."
+      "text": "Jake, 80% of us rely on phones for maps—how would you find the coffee shop without GPS?"
     },
     {
       "speaker": "A",
       "tag": "REALITY CHECK",
-      "text": "When you test 'Would You Take $1 Million to Never Use a Smartphone Again' under real-world liability and edge cases, one bad hallucination destroys years of trust."
+      "text": "You’d miss texts, but you’d gain face-to-face chats at family dinners—no scrolling, just real connection."
     },
     {
       "speaker": "B",
       "tag": "COUNTER-EVIDENCE",
-      "text": "Except humans make those exact mistakes every single day, Jake, while verifiable AI systems improve across millions of cases overnight."
+      "text": "Real emergencies require instant access—your $1M can’t replace a phone’s 911 call or work alerts."
     },
     {
       "speaker": "A",
       "tag": "FINAL VERDICT",
-      "text": "So here is the real question on Would You Take $1 Million to Never Use a Smartphone Again: do you trust human accountability or algorithmic scale?"
+      "text": "Would you trade $1M for a life trapped in 2008? The choice isn’t just about tech—it’s about freedom vs. survival."
     }
   ]
 }
