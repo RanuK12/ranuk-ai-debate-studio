@@ -997,5 +997,194 @@
       "tag": "FINAL VERDICT",
       "text": "Would you trade $1M for a life trapped in 2008? The choice isn’t just about tech—it’s about freedom vs. survival."
     }
+  ],
+  "rich_no_friends": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "I’m Victor Hale, and I’ve turned a single million-dollar deal into a life of choice. No friends, but I can buy a private jet tomorrow."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Maya Lopez, and I’ve watched a single friend bring soup to a cold night. Money can’t replace that warmth."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Victor: Maya, without cash you can’t pay the rent when the landlord shows up. Loyal friends can’t cover a mortgage."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Maya: Yet my neighbor stayed late fixing my broken pipe, saving thousands. Friendship turned a disaster into a dinner party."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Victor: Choose a bank account that never sleeps, or a handful of hugs that can’t pay the electric bill."
+    }
+  ],
+  "cats_vs_dogs_love": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "Dogs love you every day—my client’s Lab waits at the door for 30 minutes, even when it’s raining."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Ben, your Lab’s loyalty is programmed. My cat, Oliver, chose me—he ignores my sister’s treats and only eats off my lap."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Oliver’s choice is fleeting. Last night, he ignored me for 12 hours after I spilled coffee on his bed."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "That’s because he’s testing your patience. Dogs, like your client’s Golden, bark at strangers but never leave you at a first date."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So who’s really loyal? A dog that guards you, or a cat that walks away when you’re not perfect?"
+    }
+  ],
+  "iphone_vs_android_scam": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "iPhones charge $1000 for a fingerprint sensor Android had in 2014. That’s a scam."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Leo, your 2014 phone still gets updates. My 2018 iPhone 8 still runs like new."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But your 2018 iPhone 8 won’t run the latest games or apps. That’s a downgrade."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "My 2018 iPhone 8 still holds 90% of its resale value. Yours? Less than 20%."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So, is it a scam to buy a phone that’s obsolete in two years?"
+    }
+  ],
+  "check_partner_phone": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "If you catch your partner texting their ex at the coffee shop, checking is fair—trust is already gone."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Nick, 60% of couples say checking a partner's phone is a dealbreaker—privacy is non-negotiable."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Grace, but if they're hiding something, checking is the only way to know—like a first date where you check their phone for red flags."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Nick, but what if they're just checking your phone? The real betrayal is the lack of trust, not the checking."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So, is checking ever okay? Only if you're willing to lose the relationship over it."
+    }
+  ],
+  "tipping_too_far": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "Sam, 25% tips at a coffee counter are pure guilt-tripping. A $5 latte with a 25% tip is $6.25—more than the coffee costs."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Sam, you’re missing the point. A $10 tip on a $5 bill is $11.50 an hour—barely above minimum wage."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But $11.50 an hour is a starvation wage. Servers need $15+ to cover rent in NYC."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Exactly! That’s why tipping is the only way they make ends meet. A $50 dinner with 20% tips is $60—$12/hour."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So you’re saying guilt-tripping is the only way to pay workers fairly? That’s not a culture—it’s exploitation."
+    }
+  ],
+  "first_date_who_pays": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "Ryan, the person who asked you out should pay. Studies show 70% of breakups happen over money."
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Zoe, splitting the bill is standard in 2024. A waiter won’t let you pay separately for a family dinner."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "Ryan, if you split, the other person might feel you’re paying for their effort, not the date."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Zoe, at a coffee shop, you both order drinks—split the tab, no awkwardness. It’s fairness, not guilt."
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "Ryan, if you’re the one who asked, you’re the one who should pay—unless you want to explain why."
+    }
+  ],
+  "kids_phone_before_13": [
+    {
+      "speaker": "A",
+      "tag": "OPENING HOOK",
+      "text": "A phone keeps kids safe and connected. Every classmate already has one at 12—why wait?"
+    },
+    {
+      "speaker": "B",
+      "tag": "LIVE INTERRUPT",
+      "text": "Mark, studies show kids under 13 have worse sleep and focus. A phone at dinner ruins family time."
+    },
+    {
+      "speaker": "A",
+      "tag": "REALITY CHECK",
+      "text": "But Nora, a 12-year-old texting at a coffee shop isn’t ‘ruining’—it’s how teens bond now."
+    },
+    {
+      "speaker": "B",
+      "tag": "COUNTER-EVIDENCE",
+      "text": "Yet a 12-year-old’s brain isn’t ready for that. A first date is risky—why let a phone be the first date?"
+    },
+    {
+      "speaker": "A",
+      "tag": "FINAL VERDICT",
+      "text": "So, do we let kids navigate adulthood early, or protect their brains for the future?"
+    }
   ]
 }
